@@ -1,0 +1,11 @@
+{
+  "name": "momentum-desktop",
+  "private": true,
+  "scripts": {
+    "tauri:dev": "tauri dev",
+    "tauri:build": "npm.cmd --prefix .. run build && tauri build"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "^2.0.0"
+  }
+}
