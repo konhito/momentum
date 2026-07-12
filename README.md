@@ -21,7 +21,7 @@ Most planners let you collect tasks. Momentum asks a more useful question:
 It keeps the day visible from 06:00 to 23:00, protects gym/work/deep-work anchors, leaves breathing room, and makes it easy to move a block instead of pretending it never happened.
 
 <p align="center">
-  <img src="https://media.giphy.com/media/g0yitbeISWrw6HRDgr/giphy.gif" width="340" alt="Procrastinating to-do list meme" />
+  <img src="https://media.giphy.com/media/OOyWVyGXpmSZigDMZN/giphy.gif" width="340" alt="Locked-in work mode meme" />
 </p>
 
 ## The loop
